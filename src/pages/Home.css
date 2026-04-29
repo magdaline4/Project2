@@ -1,0 +1,109 @@
+/* Reset */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* Main container */
+.home-container {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #000000, #240046, #5a189a, #b39ddb, #ffffff);
+  background-size: 200% 200%;
+  animation: gradientMove 6s ease infinite;
+
+  color: white;
+  text-align: center;
+}
+
+/* Background animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 💕 Hearts */
+.hearts {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.hearts span {
+  position: absolute;
+  bottom: -50px;
+  animation: floatHearts linear infinite;
+  opacity: 0.8;
+  text-shadow:
+    0 0 5px currentColor,
+    0 0 10px currentColor,
+    0 0 20px currentColor;
+}
+
+@keyframes floatHearts {
+  0% { transform: translateY(0) scale(1); opacity: 0; }
+  20% { opacity: 1; }
+  50% { transform: translateY(-50vh) scale(1.2); }
+  100% { transform: translateY(-100vh) scale(1); opacity: 0; }
+}
+
+
+/* ❤️ Image */
+.lover-photo {
+  width: 250px;
+  height: 300px;
+  border-radius: 200px;
+  object-fit: cover;
+  box-shadow: 0 0 30px #ffffff, 0 0 60px #6a0dad;
+  animation: float 3s ease-in-out infinite;
+  z-index: 1;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Title */
+.title {
+  margin-top: 20px;
+  font-size: 1.8rem;
+  z-index: 1;
+}
+
+/* Button */
+.start-btn {
+  margin-top: 30px;
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #6a0dad;
+  cursor: pointer;
+  transition: 0.3s;
+  z-index: 1;
+}
+
+.start-btn:hover {
+  transform: scale(1.1);
+}
+
+.start-btn:active {
+  transform: scale(1.2);
+  box-shadow: 0 0 20px #6a0dad;
+}

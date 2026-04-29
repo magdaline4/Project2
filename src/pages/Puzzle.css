@@ -1,0 +1,138 @@
+/* 🌈 Animated Background */
+.page-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg, #ffffff, #3b0066, #000000, #d00f36);
+  background-size: 400% 400%;
+  animation: bgMove 8s ease infinite;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🧩 Center box */
+.puzzle-container {
+  text-align: center;
+  padding: 20px;
+  height: 590px;
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.4);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* Title */
+.title {
+  font-size: 30px;
+  color: white;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  justify-content: center;
+  gap: 4px;
+}
+
+/* Tiles */
+.tile {
+  width: 110px;
+  height: 110px;
+  border-radius: 10px;
+  border: 2px solid rgba(255,255,255,0.5);
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+/* hover effect */
+.tile:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px white;
+}
+
+/* selected */
+.selected {
+  outline: 3px solid yellow;
+}
+
+/* swap animation */
+.swap {
+  animation: pop 0.3s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1) rotate(2deg); }
+  100% { transform: scale(1); }
+}
+
+/* Win box */
+.win-box {
+  margin-top: 20px;
+  animation: fadeIn 1s ease;
+}
+
+.win-text {
+  color: white;
+  font-size: 24px;
+  text-shadow: 0 0 10px pink;
+}
+
+.btn-container {
+   display: flex;
+  justify-content: center;
+  align-items: center;   /* add this */
+  margin-top: 20px;
+  width: 100%;   
+}
+/* heart button */
+.heart-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px !important;
+  font-size: 20px !important;
+  border: none;
+  border-radius: 50px !important;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(45deg, #ff0066, #6a00ff);
+  box-shadow: 0 0 15px rgba(255, 0, 100, 0.6);
+  transition: all 0.3s ease;
+   min-width: 300px;   /* keeps it visually centered */
+  justify-content: center;
+  margin-right: 29px;
+  top: 547px;
+}
+
+.heart-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 25px rgba(255, 0, 150, 0.9);
+}
+
+.heart-icon {
+  font-size: 22px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+.btn-text {
+  font-weight: bold;
+}
+.win-box {
+  margin-top: 20px;
+  animation: fadeIn 1s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* important */
+}

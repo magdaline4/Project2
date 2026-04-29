@@ -1,0 +1,90 @@
+/* Full screen */
+.start-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+background: linear-gradient(135deg, #1a1a1a, #9a5959, #ff6666, #ffffff);  overflow: hidden;
+  position: relative;
+  transition: background 1s ease;
+}
+
+/* 🌌 Smooth romantic background change */
+.start-container.fade-bg {
+  background: linear-gradient(135deg, #000000, #6a0dad, #ffffff);
+}
+
+/* Image */
+.start-image {
+  width: 350px;
+  height: 350px;
+  border-radius: 200px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  z-index: 2;
+}
+
+/* Hover */
+.start-image:hover {
+  transform: scale(1.05);
+}
+
+/* 💖 ZOOM IN → OUT ANIMATION */
+.start-image.zoom {
+  animation: zoomEffect 1.5s ease forwards;
+}
+
+@keyframes zoomEffect {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.5);
+  }
+  70% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}
+
+/* 💕 Floating hearts */
+.hearts {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hearts span {
+  position: absolute;
+  bottom: -50px;
+  color: #b39ddb;
+  font-size: 20px;
+  animation: floatHearts linear infinite;
+}
+
+/* Random positions */
+.hearts span:nth-child(1) { left: 10%; animation-duration: 6s; }
+.hearts span:nth-child(2) { left: 30%; animation-duration: 8s; }
+.hearts span:nth-child(3) { left: 50%; animation-duration: 7s; }
+.hearts span:nth-child(4) { left: 70%; animation-duration: 9s; }
+.hearts span:nth-child(5) { left: 90%; animation-duration: 6s; }
+
+/* Heart animation */
+@keyframes floatHearts {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}

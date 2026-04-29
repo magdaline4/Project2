@@ -1,0 +1,37 @@
+
+
+
+
+const data = [
+  { img: "/assets/images/1.jpeg", msg: "You are my happiness 💖" },
+  { img: "/assets/images/2.jpeg", msg: "My life is beautiful because of you 💕" },
+  { img: "/assets/images/3.jpeg", msg: "I love you forever ❤️" },
+  { img: "/assets/images/4.jpeg", msg: "You make my world brighter 🌟" },
+  { img: "/assets/images/5.jpeg", msg: "Every moment with you is special 💫" },
+  { img: "/assets/images/6.jpeg", msg: "You are my dream come true 💭" },
+  { img: "/assets/images/7.jpeg", msg: "I’m lucky to have you 💞" },
+  { img: "/assets/images/8.jpeg", msg: "You complete me ❤️" },
+  { img: "/assets/images/9.jpeg", msg: "Forever yours 💖" },
+  { img: "/assets/images/10.jpeg", msg: "You are my sunshine ☀️" },
+  { img: "/assets/images/11.jpeg", msg: "My heart beats for you 💓" },
+  { img: "/assets/images/12.jpeg", msg: "You are my favorite person 💕" },
+  { img: "/assets/images/13.jpeg", msg: "Together forever 💑" },
+  { img: "/assets/images/14.jpeg", msg: "You are my everything 💖" },
+  { img: "/assets/images/15.jpeg", msg: "Love you more every day 💘" },
+  { img: "/assets/images/16.jpeg", msg: "You are my forever love ❤️" },
+  { img: "/assets/images/17.jpeg", msg: "My world revolves around you 🌍" },
+  { img: "/assets/images/18.jpeg", msg: "You make me smile always 😊" },
+  { img: "/assets/images/19.jpeg", msg: "Endless love for you 💞" },
+  { img: "/assets/images/20.jpeg", msg: "You are my heartbeat 💓" },
+  { img: "/assets/images/21.jpeg", msg: "My love, my life 💖" },
+  { img: "/assets/images/22.jpeg", msg: "You are my angel 😇" },
+  { img: "/assets/images/23.jpeg", msg: "Love you endlessly 💕" },
+  { img: "/assets/images/24.jpeg", msg: "You are my peace 🕊️" },
+  { img: "/assets/images/25.jpeg", msg: "Always with you ❤️" },
+  { img: "/assets/images/26.jpeg", msg: "You are my heart 💘" },
+  { img: "/assets/images/27.jpeg", msg: "You are my forever 💞" },
+  { img: "/assets/images/28.jpeg", msg: "My happiest place is with you 💖" },
+  { img: "/assets/images/29.jpeg", msg: "You are my love story 📖" },
+  { img: "/assets/images/30.jpeg", msg: "Forever and always ❤️" },
+  { img: "/assets/images/31.jpeg", msg: "You are my everything, always 💕" }
+];
