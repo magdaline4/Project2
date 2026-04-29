@@ -33,7 +33,6 @@ const data = [
   { img: "/assets/images/28.jpeg", msg: "My happiest place is with you 💖" },
   { img: "/assets/images/29.jpeg", msg: "You are my love story 📖" },
   { img: "/assets/images/30.jpeg", msg: "Forever and always ❤️" },
-  { img: "/assets/images/31.jpeg", msg: "You are my everything, always 💕" }
 ];
 
 const groupedData = [];
