@@ -18,7 +18,7 @@ export default function Start() {
   return (
     <div className={`start-container ${animate ? "fade-bg" : ""}`}>
       <img
-        src="/assets/images/13.jpeg"
+        src="/assets/images/10.jpg"
         alt="lover"
         className={`start-image ${animate ? "zoom" : ""}`}
         onClick={handleClick}

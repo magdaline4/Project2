@@ -101,7 +101,7 @@ export default function Final() {
         <source src="/assets/music/birthday3.mp3" />
       </audio>
 
-      <h1 className="main-text">Happy Birthday My betterHalf 💖</h1>
+      <h1 className="main-text">Happy Birthday My Lovable Dad 💖</h1>
 
       {/* 💞 Flip Card */}
       {!showSurprisePhoto &&
@@ -113,14 +113,14 @@ export default function Final() {
             <div className="flip-card-inner">
               <div className="flip-card-front">
                 <img
-                  src="/assets/images/13.jpeg"
+                  src="/assets/images/14.jpg"
                   alt="Our memory"
                   className="final-img"
                 />
               </div>
               <div className="flip-card-back">
                 <img
-                  src="/assets/images/18.jpeg"
+                  src="/assets/images/9.jpg"
                   alt="Another memory"
                   className="final-img"
                 />
@@ -139,8 +139,9 @@ export default function Final() {
       {/* ❓ Quiz */}
       {startQuiz && !answered && (
         <div className="quiz-card">
-          <p className="quiz-question">Do You Have Lover? 💕</p>
-          <div className="answer-row">
+<p className="quiz-question">
+  Dad, Ready For A Surprise Full Of Memories? 🎁❤️
+</p>          <div className="answer-row">
             <button className="answer-btn" onClick={() => handleAnswer(false)}>
               No
             </button>
@@ -160,7 +161,7 @@ export default function Final() {
         !showSurprisePhoto3 &&
         !showSurprisePhoto4 && (
           <div className="message-card">
-            <h2>Correct answer 💖</h2>
+            <h2>Super Dad 💖</h2>
             <p>Your surprise is loading... wait 10 seconds ✨</p>
           </div>
         )}
@@ -191,27 +192,27 @@ export default function Final() {
             </div>
 
             <div className="message-card">
-              <h2>💖 You know us perfectly 💕</h2>
+              <h2>👑 You Are The Best Dad Ever ❤️</h2>
               <p>
-                You are my everything...
+                No matter how old I grow, I’ll always be your little one...
                 <br />
-                I’m so lucky to have you in my life 💫
+                I’m proud to be your child 🌟
               </p>
 
               {showSurprisePhoto && (
-                <img src="/assets/images/32.jpg" className="surprise-photo" />
+                <img src="/assets/images/10.jpg" className="surprise-photo" />
               )}
               {showSurprisePhoto1 && (
-                <img src="/assets/images/33.jpg" className="surprise-photo" />
+                <img src="/assets/images/9.jpg" className="surprise-photo" />
               )}
               {showSurprisePhoto2 && (
-                <img src="/assets/images/34.jpg" className="surprise-photo" />
+                <img src="/assets/images/18.jpg" className="surprise-photo" />
               )}
               {showSurprisePhoto3 && (
-                <img src="/assets/images/35.jpg" className="surprise-photo" />
+                <img src="/assets/images/3.jpg" className="surprise-photo" />
               )}
               {showSurprisePhoto4 && (
-                <img src="/assets/images/36.jpg" className="surprise-photo" />
+                <img src="/assets/images/11.jpg" className="surprise-photo" />
               )}
             </div>
           </div>

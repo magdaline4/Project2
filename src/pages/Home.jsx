@@ -34,7 +34,7 @@ export default function Home() {
 
     // 🎤 voice message
     const msg = new SpeechSynthesisUtterance(
-      "Happy Birthday my Darling"
+      "Happy Birthday my best Dad"
     );
     msg.rate = 0.9;
     msg.pitch = 1.2;
@@ -77,13 +77,13 @@ export default function Home() {
 
       {/* ❤️ Image */}
       <img
-        src="/assets/images/22.jpeg"
+        src="/assets/images/22.jpg"
         alt="lover"
         className="lover-photo"
       />
 
       {/* 💖 Title */}
-      <h1 className="title">For My Special One 💖</h1>
+<h1 className="title">For My Most Amazing Dad 💞</h1>
 
       {/* 🎁 Button */}
       <button className="start-btn" onClick={handleClick}>

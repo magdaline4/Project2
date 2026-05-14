@@ -3,36 +3,27 @@ import { useNavigate } from "react-router-dom";
 import "./Memory.css";
 
 const data = [
-  { img: "/assets/images/1.jpeg", msg: "You are my happiness 💖" },
-  { img: "/assets/images/2.jpeg", msg: "My life is beautiful because of you 💕" },
-  { img: "/assets/images/3.jpeg", msg: "I love you forever ❤️" },
-  { img: "/assets/images/4.jpeg", msg: "You make my world brighter 🌟" },
-  { img: "/assets/images/5.jpeg", msg: "Every moment with you is special 💫" },
-  { img: "/assets/images/6.jpeg", msg: "You are my dream come true 💭" },
-  { img: "/assets/images/7.jpeg", msg: "I’m lucky to have you 💞" },
-  { img: "/assets/images/8.jpeg", msg: "You complete me ❤️" },
-  { img: "/assets/images/9.jpeg", msg: "Forever yours 💖" },
-  { img: "/assets/images/10.jpeg", msg: "You are my sunshine ☀️" },
-  { img: "/assets/images/11.jpeg", msg: "My heart beats for you 💓" },
-  { img: "/assets/images/12.jpeg", msg: "You are my favorite person 💕" },
-  { img: "/assets/images/13.jpeg", msg: "Together forever 💑" },
-  { img: "/assets/images/14.jpeg", msg: "You are my everything 💖" },
-  { img: "/assets/images/15.jpeg", msg: "Love you more every day 💘" },
-  { img: "/assets/images/16.jpeg", msg: "You are my forever love ❤️" },
-  { img: "/assets/images/17.jpeg", msg: "My world revolves around you 🌍" },
-  { img: "/assets/images/18.jpeg", msg: "You make me smile always 😊" },
-  { img: "/assets/images/19.jpeg", msg: "Endless love for you 💞" },
-  { img: "/assets/images/20.jpeg", msg: "You are my heartbeat 💓" },
-  { img: "/assets/images/21.jpeg", msg: "My love, my life 💖" },
-  { img: "/assets/images/22.jpeg", msg: "You are my angel 😇" },
-  { img: "/assets/images/23.jpeg", msg: "Love you endlessly 💕" },
-  { img: "/assets/images/24.jpeg", msg: "You are my peace 🕊️" },
-  { img: "/assets/images/25.jpeg", msg: "Always with you ❤️" },
-  { img: "/assets/images/26.jpeg", msg: "You are my heart 💘" },
-  { img: "/assets/images/27.jpeg", msg: "You are my forever 💞" },
-  { img: "/assets/images/28.jpeg", msg: "My happiest place is with you 💖" },
-  { img: "/assets/images/29.jpeg", msg: "You are my love story 📖" },
-  { img: "/assets/images/30.jpeg", msg: "Forever and always ❤️" },
+  { img: "/assets/images/17.jpg", msg: "Thank you for always supporting me 💖" },
+  { img: "/assets/images/7.jpg", msg: "My lovable dad, you are my hero ❤️" },
+  { img: "/assets/images/15.jpg", msg: "Thank you for always supporting me 💖" },
+  { img: "/assets/images/2.jpg", msg: "You are the strength of our family 💪" },
+  { img: "/assets/images/19.jpg", msg: "Dad, your love means everything 💕" },
+  { img: "/assets/images/11.jpg", msg: "You are my inspiration every day 🌟" },
+  { img: "/assets/images/5.jpg", msg: "Your smile gives me happiness 😊" },
+  { img: "/assets/images/18.jpg", msg: "You are my guiding light ✨" },
+  { img: "/assets/images/1.jpg", msg: "Forever grateful for your love ❤️" },
+  { img: "/assets/images/14.jpg", msg: "Dad, you are my real superhero 🦸" },
+  { img: "/assets/images/9.jpg", msg: "Your hard work inspires me every day 💪" },
+  { img: "/assets/images/3.jpg", msg: "Best dad in the world 🌍" },
+  { img: "/assets/images/16.jpg", msg: "Your care and love are priceless 💕" },
+  { img: "/assets/images/8.jpg", msg: "Dad, you are my biggest blessing 🙏" },
+  { img: "/assets/images/4.jpg", msg: "Your words give me confidence 🌈" },
+  { img: "/assets/images/13.jpg", msg: "You are the heart of our home 🏡" },
+  { img: "/assets/images/6.jpg", msg: "Dad, your love is endless 💞" },
+  { img: "/assets/images/20.jpg", msg: "You always stand by my side ❤️" },
+  { img: "/assets/images/10.jpg", msg: "My life is better because of you 🌟" },
+  { img: "/assets/images/12.jpg", msg: "Dad, you are my happiness 💖" },
+  { img: "/assets/images/17.jpg", msg: "Love you forever, my lovable dad ❤️" },
 ];
 
 const groupedData = [];
@@ -102,10 +93,10 @@ export default function Memory() {
   }, []);
 
   const handleSubmit = () => {
-    if (date === "2026-04-30") {
+    if (date === "1975-05-15") {
       navigate("/final");
     } else {
-      setError("😜 Wrong date! Try again my love 💖");
+      setError("😜 Wrong date! Try again Dad 💖");
     }
   };
 
@@ -123,8 +114,7 @@ export default function Memory() {
         <source src="/assets/music/birthday2.mp3" />
       </audio>
 
-      <h2 className="memory-title">Our Memories 💕</h2>
-
+<h2 className="memory-title">Golden Memories With My Dad ✨</h2>
       {/* 🔥 SIDE BUTTONS */}
       <div className="slider-controls">
         <button className="nav-btn left" onClick={goToPrev}>←</button>
@@ -175,7 +165,7 @@ export default function Memory() {
 
         {showGift && (
           <div className="date-box show">
-            <p className="gift-text">Enter our special date 💕</p>
+            <p className="gift-text">Enter Your special date 💕</p>
 
             <input
               type="date"

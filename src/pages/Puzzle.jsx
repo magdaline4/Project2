@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./Puzzle.css";
 
-const IMAGE = "/assets/images/5.jpeg";
+const IMAGE = "/assets/images/7.jpg";
 const SIZE = 3;
 
 const createPieces = () => {
@@ -99,9 +99,9 @@ export default function PuzzlePage() {
 
         {isSolved && (
           <div className="win-box">
-            <h2 className="win-text">
-              🎉 Happy Birthday My chella Kutty ❤️
-            </h2>
+           <h2 className="win-text">
+  🌟 To The Strongest And Sweetest Dad — Happy Birthday ❤️
+</h2>
 
    <div className="btn-container">
   <button
@@ -109,8 +109,7 @@ export default function PuzzlePage() {
     onClick={() => navigate("/memory")}
   >
     <span className="heart-icon">❤️</span>
-    <span className="btn-text">Open Memories</span>
-  </button>
+<span className="btn-text">Unlock Precious Memories ✨</span>  </button>
 </div>
           </div>
         )}
